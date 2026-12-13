@@ -1125,6 +1125,537 @@ const PRODUCTS_DATA: Product[] = [
     stars: 4.9,
     reviewsCount: 112
   },
+  {
+    id: "MK-NEW05",
+    name: "蔬果淨顏卸妝巾",
+    category: "保養",
+    price: 90,
+    unit: "/包",
+    intro: "去除臉上灰塵、毛孔髒汙、卸除彩妝、保濕一次完成！",
+    vendor: "Prreti",
+    image: "/images/蔬果淨顏卸妝巾.jpg",
+    story: "去除臉上灰塵、毛孔髒汙、卸除彩妝、保濕一次完成！外出旅行或出差，不用再帶卸妝油、化妝棉，一包卸妝巾就搞定！最適合想偷懶或每次卸妝就覺得很麻煩的美眉們！市面上許多濕紙巾或卸妝巾產品，因為加了酒精、香料或較刺激的化學成份，所以長期使用反而會造成肌膚過多的負擔，卸妝雖然乾淨了，但肌膚也失去了健康。這個卸妝紙巾只採用芹菜、蕃茄、花椰菜、小黃瓜、高麗菜等天然蔬菜萃取物，溫和、清爽不刺激又具有保濕效果，不會讓您愈卸妝臉愈乾，好像給肌膚吃了一頓營養的蔬菜大餐！！！！卸妝巾的紙質柔細，不用擔心細嫩皮膚被過度摩擦，卸妝同時去除老廢角質喔！卸妝工確實做好，讓後續臉部保養步驟才有事半功倍的效果喔",
+    specs: "規格：30張/包",
+    stars: 4.9,
+    reviewsCount: 245
+  },
+  {
+    id: "MK-10m35",
+    name: "淨膚完美卸妝潔顏巾",
+    category: "盥洗",
+    price: 90,
+    unit: "/包",
+    intro: "主打「三合一的高效清潔」，能同時滿足卸妝、潔面與基礎保濕，溫和度與清爽感",
+    vendor: "Ariul",
+    image: "/images/Ariul淨膚完美卸妝潔顏巾.jpg",
+    story: "• 一步驟徹底卸淨（毛孔微塵清潔）：採用親脂親水技術，不只能快速溶解底妝，就連一般不易卸除的防水眼線、唇彩也能輕鬆抹去。經臨床實驗證實，連肉眼看不見的空氣微塵與毛孔髒污都能帶走。• 獨家 Purefull Cocktail 蔬果複合配方：內含番茄、香蕉、胡蘿蔔、蘋果、青花菜與甘藍菜等天然蔬果萃取精華。在清潔時為肌膚注入營養，幫助肌膚達到水油平衡。• 微酸性溫和不辣眼：配方符合肌膚天然屏障，弱酸性且不含酒精與人工色素，並富含向日葵籽油與洋甘菊萃取，即使用在脆弱的眼唇周圍也不易感到熏眼或刺激，非常適合敏感肌。• 免洗式高保濕水感：卸完妝後完全不黏膩、不緊繃。面巾布料質地細緻柔軟，擦拭時能鎖住水分，留下水潤柔軟的膚觸。",
+    specs: "",
+    stars: 4.8,
+    reviewsCount: 94
+  },
+  {
+    id: "MK-26y12m11",
+    name: "純素膠原蛋白眼部精華液",
+    category: "保養",
+    price: 450,
+    unit: "/支",
+    intro: "這支精華自帶冰涼鋼珠按摩頭使用時候冰冰涼涼的～可以舒緩按摩眼部肌膚同時也幫助吸收，使用後真的很有感！",
+    vendor: "AXIS-Y",
+    image: "/images/純素膠原蛋白眼部精華液.jpg",
+    story: "富含三種玻尿酸可快速為肌膚輸送水分並支持保濕另蘊含青蘋果成分有助於維持暗沉肌膚清透保護肌膚免受外界刺激  使用同時記得用按摩珠珠頭按摩眼周可以幫助去除細紋額頭法令紋都可以同步使用",
+    specs: "10ml",
+    stars: 4.8,
+    reviewsCount: 94
+  },
+  {
+    id: "MK-26y12m12-1",
+    name: "超持久光感裸膚氣墊粉餅#21",
+    category: "彩妝",
+    price: 800,
+    unit: "/組",
+    intro: "一盒兩芯。 主打高遮瑕與自然水光奶油肌，防曬係數達 SPF50+ / PA+++",
+    vendor: "JUNG SAEM MOOL",
+    image: "/images/超持久光感裸膚氣墊粉餅.jpg",
+    story: "原生水光奶油肌。採用微米級粉體技術與保濕成分，上臉後呈現細緻的透亮光澤，而非油膩感，且具備中上程度的遮瑕力，能修飾泛紅與毛孔。持妝不暗沉。粉體能貼合肌膚紋理，長時間帶妝不易氧化變灰，出油後反而會融合為更自然的奶油光澤。專利調色盤設計。粉撲夾層背面設計有立體網格紋路，沾取粉底後先在上面輕拍勻粉，能避免一次沾取過多造成厚重或卡粉。",
+    specs: "",
+    stars: 4.8,
+    reviewsCount: 94
+  },
+  {
+    id: "MK-26y12m12-2",
+    name: "超持久光感裸膚氣墊粉餅#23",
+    category: "彩妝",
+    price: 800,
+    unit: "/組",
+    intro: "一盒兩芯。 主打高遮瑕與自然水光奶油肌，防曬係數達 SPF50+ / PA+++",
+    vendor: "JUNG SAEM MOOL",
+    image: "/images/超持久光感裸膚氣墊粉餅.jpg",
+    story: "原生水光奶油肌。採用微米級粉體技術與保濕成分，上臉後呈現細緻的透亮光澤，而非油膩感，且具備中上程度的遮瑕力，能修飾泛紅與毛孔。持妝不暗沉。粉體能貼合肌膚紋理，長時間帶妝不易氧化變灰，出油後反而會融合為更自然的奶油光澤。專利調色盤設計。粉撲夾層背面設計有立體網格紋路，沾取粉底後先在上面輕拍勻粉，能避免一次沾取過多造成厚重或卡粉。",
+    specs: "",
+    stars: 4.8,
+    reviewsCount: 94
+  },
+  {
+    id: "MK-26y12m13",
+    name: "兒童活性益生菌 優格草莓口味",
+    category: "保健",
+    price: 590,
+    unit: "/罐",
+    intro: "30億兒童活性益生菌 2～12歲",
+    vendor: "BB LAB",
+    image: "/images/兒童活性益生菌.jpg",
+    story: "維生素 D3。 幫助鈣質與磷的吸收及利用，支持成長期兒童的骨骼與牙齒正常發育。• 鋅（氧化鋅）。 有助於維持正常的免疫機能與細胞分裂，補充日常所需微量元素。• 益生質與兒童適口設計。 添加果寡糖、半乳寡糖、木寡糖等益生質作為好菌養分，並搭配冷凍乾燥草莓粉與優格香料，呈現酸甜好入口的粉末口感，提升孩子的接受度。• 建議每日 1 次、每次 1 包！",
+    specs: "容量60條/罐",
+    stars: 4.8,
+    reviewsCount: 94
+  },
+  {
+    id: "MK-26y12m14",
+    name: "護肝健康益生菌 藍莓風味",
+    category: "保健",
+    price: 590,
+    unit: "/罐",
+    intro: "30億兒童活性益生菌 2～12歲",
+    vendor: "BB LAB",
+    image: "/images/護肝健康益生菌.jpg",
+    story: "提供保證 30 億 CFU 活菌數（結合植物乳桿菌、鼠李糖乳桿菌等複合益生菌株）並搭配益生元（FOS 果寡糖），協助維持消化道菌叢平衡與排便順暢。結合益生菌、水飛蓟素（奶薊草）與維生素 B 群，主打肝臟健康與能量代謝支援。水飛薊素：具有抗氧化與保護肝細胞的特性，常用於支援肝臟正常代謝功能，減輕熬夜、飲食油膩或飲酒帶來的負擔。",
+    specs: "容量60條/罐  每日 1 次，每次 2 包。經常熬夜、加班、應酬飲酒、容易疲勞者。",
+    stars: 4.8,
+    reviewsCount: 94
+  },
+  {
+    id: "MK-26y12m15-1",
+    name: "無痕自然遮瑕粉底棒SPF50+PA++++#01",
+    category: "彩妝",
+    price: 730,
+    unit: "/支",
+    intro: "乾肌友善不卡粉： 通過皮膚刺激測試，含保濕舒緩成分，化妝同時護膚。化妝新手必備！立即體驗 3 秒無痕底妝！",
+    vendor: "OBgE",
+    image: "/images/OBgE無痕自然遮瑕粉底棒01.jpg",
+    story: "3 秒自然無痕： 眾多知名 YouTuber 強烈推薦！一抹一掃，極速打造無瑕、無光澤的自然啞光妝效。男女適用神物： 極簡護膚化妝流程，專為追求自然妝感的男女設計，化妝新手也能「零失手」。三合一黑科技： 一支完美結合「保濕化妝水 + SPF50+ PA++++ 高效防曬 + 遮瑕粉底」。內置專業化妝掃： 自帶極密刷頭，連鼻翼死角位都能輕鬆掃勻，且刷頭可拆卸扭出清洗，乾淨衛生。24小時超持久： 超微細覆蓋粉末完美隱形毛孔與瑕疵。高溫流汗不脫妝、戴口罩不蹭花、長時間不暗沉氧化！",
+    specs: "",
+    stars: 4.8,
+    reviewsCount: 94
+  },
+  {
+    id: "MK-26y12m15-2",
+    name: "無痕自然遮瑕粉底棒SPF50+PA++++#03",
+    category: "彩妝",
+    price: 730,
+    unit: "/支",
+    intro: "乾肌友善不卡粉： 通過皮膚刺激測試，含保濕舒緩成分，化妝同時護膚。化妝新手必備！立即體驗 3 秒無痕底妝！",
+    vendor: "OBgE",
+    image: "/images/OBgE無痕自然遮瑕粉底棒03.jpg",
+    story: "3 秒自然無痕： 眾多知名 YouTuber 強烈推薦！一抹一掃，極速打造無瑕、無光澤的自然啞光妝效。男女適用神物： 極簡護膚化妝流程，專為追求自然妝感的男女設計，化妝新手也能「零失手」。三合一黑科技： 一支完美結合「保濕化妝水 + SPF50+ PA++++ 高效防曬 + 遮瑕粉底」。內置專業化妝掃： 自帶極密刷頭，連鼻翼死角位都能輕鬆掃勻，且刷頭可拆卸扭出清洗，乾淨衛生。24小時超持久： 超微細覆蓋粉末完美隱形毛孔與瑕疵。高溫流汗不脫妝、戴口罩不蹭花、長時間不暗沉氧化！",
+    specs: "",
+    stars: 4.8,
+    reviewsCount: 94
+  },
+  {
+    id: "MK-26y12m16",
+    name: "精華潤唇膏",
+    category: "保養",
+    price: 260,
+    unit: "/支",
+    intro: "無色薄荷.  高保濕、無色潤唇膏",
+    vendor: "自然樂園NR",
+    image: "/images/NR精華潤唇膏.jpg",
+    story: "潤唇膏可形成油性保濕膜，讓雙唇充滿健康滋潤的雙唇。",
+    specs: "",
+    stars: 4.8,
+    reviewsCount: 94
+  },
+  {
+    id: "MK-26y12m17",
+    name: "WHOOSPA 御泉洗髮護髮三件套盒",
+    category: "保養",
+    price: 1080,
+    unit: "/盒",
+    intro: "洗髮。Essence Shampoo。350ml × 2瓶 護髮素.  Essence Rinse. 220ml × 1瓶",
+    vendor: "WHOO后",
+    image: "/images/御泉洗髮護髮三件套盒.jpg",
+    story: " 洗髮。蘊含黃連等宮廷韓方精華，能深層清潔頭皮油脂、調理頭皮熱氣並重建水油平衡，幫助強韌髮根、預防脫髮。 護髮素蘊含地黃等韓方草本成分，能修護因燙染或乾燥受損的毛鱗片，撫平毛躁並為髮絲補充潤澤與光澤感。",
+    specs: "洗髮350ml × 2瓶 護髮素220ml × 1瓶",
+    stars: 4.8,
+    reviewsCount: 94
+  },
+  {
+    id: "MK-26y12m18",
+    name: "EyeCool Renew PDRN 人工淚液",
+    category: "保健",
+    price: 380,
+    unit: "/盒",
+    intro: "修復微損傷，PDRN 具備「再生修復」機制，許多長期配戴隱形眼鏡、因眼睛沙沙有異物感而困擾的用戶，或做過睫毛嫁接手術後眼睛被膠水刺激乾痛的人反饋，點完幾天後眼睛乾澀與刺痛感明顯舒緩 非單純補水，而是深層滋養，一般常規人工淚液多只有「短暫補水」功能，但此款添加了玻尿酸與 PDRN 雙重配方，被許多藥師形容像是眼睛的「再生修復軟膏」，而非單純的保濕繃帶質地與舒適度優異：採用無防腐劑、獨立單支包裝，點入眼睛時非常溫和、完全沒有辛辣或刺痛感，性質接近天然淚液配戴隱形眼鏡時可直接使用‼️經醫學確認，配戴軟性或硬性隱形眼鏡期間皆可直接點用，對上班族及 3C 重度用眼族群相當方便",
+    vendor: "東亞製藥",
+    image: "/images/RenewPDRN人工淚液.jpg",
+    story: " DRN（聚脫氧核糖核苷酸）：萃取自鮭魚 DNA 的修護成分，能促進角膜上皮細胞再生，修復因長期佩戴隱形眼鏡或環境因素造成的眼表微小損傷 保濕與營養：含有透明質酸（玻尿酸），能為乾澀的眼睛提供長效保濕，並補充角膜與結膜所需的營養無防腐劑設計：不含防腐劑，採用單次使用的獨立包裝（0.5ml x 30支），安全衛生，適合敏感眼睛及隱形眼鏡佩戴者使用",
+    specs: "0.5ml x30支裝  ️通常建議每日滴入 2 至 4 次，每次 2 至 3 滴   單支包裝開封後建議於 24 小時內要使用完喔！",
+    stars: 4.8,
+    reviewsCount: 94
+  },
+  {
+    id: "MK-26y12m19",
+    name: "隨心所欲絲絨腮紅膏 06 無花果",
+    category: "彩妝",
+    price: 220,
+    unit: "/個",
+    intro: "低飽和的乾燥無花果玫瑰棕，溫柔知性。",
+    vendor: "BBIA",
+    image: "/images/隨心所欲絲絨腮紅膏.jpg",
+    story: "低飽和的乾燥無花果玫瑰棕，溫柔知性。",
+    specs: "",
+    stars: 4.8,
+    reviewsCount: 94
+  },
+  {
+    id: "MK-26y12m20",
+    name: "醫美級高效PDRN修護霜PD3新版",
+    category: "保養",
+    price: 860,
+    unit: "/支",
+    intro: "1200ppm高濃度PDRN鮭魚DNA提取物，類「嬰兒針」修復力，敏感肌/醫美術後必備～• 高純度 PDRN（1,200 ppm）。採用 99% 高純度鮭魚 DNA 萃取成分，分子極細小（小於毛孔的 1/3,000），有助於舒緩泛紅、修護受損肌膚屏障，常作為醫美術後或換季敏感時的穩定保養。• 保濕與彈潤配方。添加水解膠原蛋白（Hydrolyzed Collagen）與水解玻尿酸（Hydrolyzed Hyaluronate），能深層補水並維持肌膚澎潤彈性。• 提亮與舒緩成分。結合菸鹼醯胺（Niacinamide）與泛醇（Panthenol），幫助改善暗沉、均勻膚色，同時強化肌膚防禦力。",
+    vendor: "Dr. Reju-All",
+    image: "/images/醫美級高效PDRN修護霜PD3新版.jpg",
+    story: "1200ppm醫美級PDRN：深層修復受損肌，加速細胞再生 術後專用：雷射/微針後鎮定修復，預防反黑泛紅敏感肌友好：無酒精香精，舒緩乾燥紅血絲提亮抗皺：菸鹼醯胺+泛醇，彈潤透亮不黏膩",
+    specs: "容量20ml",
+    stars: 4.8,
+    reviewsCount: 94
+  },
+  {
+    id: "MK-26y12m21",
+    name: "WHOOSPA 頭皮抗老防脫豐盈洗護髮禮盒",
+    category: "保養",
+    price: 1200,
+    unit: "/盒",
+    intro: "結合了宮廷韓方草本精萃與現代頭皮養護技術，主打改善頭皮老化與強化髮根支撐力。",
+    vendor: "WHOO后",
+    image: "/images/頭皮抗老防脫豐盈洗護髮禮盒.jpg",
+    story: "添加了人蔘萃取、黃蓮、檀香與野菊花等成分，能舒緩頭皮熱氣、維持油水平衡並帶來高雅的木質漢方香氣。",
+    specs: "頭皮抗老防脫豐盈洗髮精350ml瓶 × 1. 補充罐350ml*1. 韓方精萃甦活潤絲精220ml 瓶 × 1",
+    stars: 4.8,
+    reviewsCount: 94
+  },
+  {
+    id: "MK-26y12m22",
+    name: "毛孔無痕x精萃安瓶",
+    category: "保養",
+    price: 560,
+    unit: "個",
+    intro: "這罐高效安瓶不止是可取代化妝水精華直接使用的濃縮精萃，採用全球23種野生草本成分萃取，進而達到最佳皮膚改善功效好吸收不油膩，但是就連乾肌都能補水到位！",
+    vendor: "DEMAR ",
+    image: "/images/毛孔無痕x精萃安瓶.jpg",
+    story: "這一罐不是智商稅，是真正能夠實現毛孔隱形的超濃縮精萃～  有效收縮毛孔面積、深度、體積，並修復肌膚損傷  實測連續使用四周後毛孔面積-77.78%  毛孔體積-29.11% 深度-9.28%  肌膚細紋改善達到6.25% 彈力增加2.87%!!  通過皮膚敏感測試指數0.00，敏感人也可安心使用",
+    specs: "容量170ml",
+    stars: 4.8,
+    reviewsCount: 94
+  },
+  {
+    id: "MK-26y12m23",
+    name: "玻尿酸保濕膠囊噴霧",
+    category: "保養",
+    price: 570,
+    unit: "罐",
+    intro: "全膚質與多場景適用。 通過非致粉刺測試，無論是乾性、混合性、油性或敏感肌皆可使用。• 日常保養前導。 洗臉後距離臉部約 10 至 20 公分均勻噴灑，輕拍至吸收即可作為化妝水或前導精華。• 妝前打底保濕。 上妝前使用能撫平乾燥起皮，讓後續粉底更加服貼透亮。• 妝後定妝與補水。 完妝後噴灑可降低粉感並增添自然光澤，下午出油或待在冷氣房時也能隨時補噴急救。",
+    vendor: "Anua",
+    image: "/images/玻尿酸保濕膠囊噴霧.jpg",
+    story: "高濃度 PDRN。 源自鮭魚的修護成分。能強化肌膚屏障、提升彈性並改善暗沉與細紋。 多重玻尿酸與膠原蛋白。 搭配水解玻尿酸與超微細分子膠原蛋白，深入角質層補水鎖水，讓乾燥肌膚恢復柔嫩澎潤。• 精華油微囊膠囊科技。 瓶內可見懸浮的藍綠色微粒膠囊，按壓噴出時膠囊會瞬間破裂並與水感精華融合，在肌膚表面形成輕盈薄透的保濕水光膜。• 廣角超細緻噴霧。 噴頭能釋放極細微的水霧，均勻覆蓋全臉而不易產生水珠或斑駁水痕，帶妝使用也不會破壞底妝。• 水潤不黏膩膚感。 質地清爽好吸收，能暫時降低膚表溫度並舒緩乾燥緊繃，改善油水不平衡與乾紋問題。",
+    specs: "容量100ml",
+    stars: 4.8,
+    reviewsCount: 94
+  },
+  {
+    id: "MK-26y12m25",
+    name: "DRN透明質酸100膠原蛋白膠囊保濕精華",
+    category: "保養",
+    price: 530,
+    unit: "罐",
+    intro: "這是一款具有即時補水和光澤提亮效果的美容精華，結合PDRN、透明質酸及膠原蛋白三大高效成分，旨在改善肌膚水分、彈性及光澤。含有PDRN、透明質酸及膠原蛋白，提供三重保濕效果，瞬間改善肌膚潤澤度。創新「智能膠囊技術」幫助成分深層滲透，提高吸收率與吸收速度。皮膚科測試證明：使用一次即可感受到明顯的水分提拉效果，持續使用肌膚更為光滑、亮麗。",
+    vendor: "Anua",
+    image: "/images/透明質酸100膠原蛋白膠囊保濕精華.jpg",
+    story: "PDRN：促進肌膚再生，增強肌膚屏障，改善肌膚健康。透明質酸：增加肌膚含水量，鎖住水分，提升肌膚柔軟度與彈性。膠原蛋白：提供肌膚結構支持，增強肌膚彈性和張力。根據人體試驗，有助於提高透明質酸合成酶及膠原蛋白生成。試驗顯示，使用後透明質酸合成酶增加81.8%，膠原蛋白增加達 67.6%。此精華液未添加人工香料，可能存在PDRN 成分自然氣味，這並不影響產品的安全及效果。安心使用即可。",
+    specs: "容量30ml",
+    stars: 4.8,
+    reviewsCount: 94
+  },
+  {
+    id: "MK-26y12m26",
+    name: "簡易居家燙睫毛套組",
+    category: "彩妝",
+    price: 880,
+    unit: "組",
+    intro: "主打「免膠水設計」與「濃稠膏狀藥劑」，讓新手在家也能輕鬆完成約 4 週持久度的自然捲翹睫毛",
+    vendor: "COSNORI",
+    image: "/images/簡易居家燙睫毛套組.jpg",
+    story: "1. 清潔眼周。 徹底卸除眼妝並擦乾眼皮與睫毛，確保無油脂與水分殘留。2. 貼上矽膠墊片。 依睫毛長度選擇合適尺寸（如一般長度可選 M），將墊片中心對準瞳孔、貼近睫毛根部固定。3. 梳理固定睫毛。 用刷子沾取適量固定蠟（Wax）薄塗在矽膠墊上，將睫毛一根根向上梳順並貼合於墊片。4. 塗抹 1 號劑（軟化）。 均勻塗抹 1 號藥劑覆蓋睫毛（避開根部與眼皮），靜待約 5～10 分鐘後以棉片徹底擦拭乾淨。5. 塗抹 2 號劑（定型）。 接著塗抹 2 號藥劑，同樣靜待約 5～10 分鐘後擦拭乾淨。6. 清潔整理。 清除多餘殘留物並取下矽膠墊，用螺旋刷將睫毛梳順即可；操作後建議 48 小時內避免睫毛碰水。",
+    specs: "(五回份)",
+    stars: 4.8,
+    reviewsCount: 94
+  },
+  {
+    id: "MK-26y12m27",
+    name: "素顏膠原蛋白霜SPF50+ PA++++",
+    category: "彩妝",
+    price: 480,
+    unit: "支",
+    intro: "主打防曬、提亮潤色與日常素顏妝效。",
+    vendor: "Veulache",
+    image: "/images/素顏膠原蛋白霜.jpg",
+    story: "• 自然潤色提亮。 粉膚色乳霜質地，塗抹後能修飾暗沉與膚色不均，呈現輕薄透亮的素顏好氣色，適合不想化濃妝或趕時間出門時單擦，也可作為妝前打底。• 保濕滋養成分。 內含水解膠原蛋白與菸鹼醯胺等成分，上妝同時提供基礎保濕與彈潤感。",
+    specs: "容量 30g",
+    stars: 4.8,
+    reviewsCount: 94
+  },
+  {
+    id: "MK-26y12m28",
+    name: "維他命C穀胱甘肽亮膚噴霧",
+    category: "保養",
+    price: 490,
+    unit: "罐",
+    intro: "主打提亮暗沉與日常補水保濕",
+    vendor: "Arencia",
+    image: "/images/維他命C穀胱甘肽亮膚噴霧.jpg",
+    story: "* 提亮抗氧：含有維他命C、穀胱甘肽與菸鹼醯胺，幫助改善膚色不均與暗沉感。* 保濕舒緩：搭配神經醯胺NP、泛醇（B5）等成分，質地清爽好吸收，適合日常補水。* 保養第一步：洗臉後距離臉部約 10–20 公分噴 3–4 下，輕拍幫助吸收。* 妝前與日間補噴：可作為妝前打底，或在冷氣房乾燥、防曬或上妝後隨時補噴",
+    specs: "容量100 ml",
+    stars: 4.8,
+    reviewsCount: 94
+  },
+  {
+    id: "MK-26y12m29",
+    name: "極淨毛孔胜肽黑頭霜組合",
+    category: "保養",
+    price: 550,
+    unit: "組",
+    intro: "主打無需硬擠或使用撕拉鼻貼，透過「霜轉油」技術溫和軟化並帶走毛孔內的黑頭、白頭與多餘皮脂。",
+    vendor: "FULLY",
+    image: "/images/極淨毛孔胜肽黑頭霜組合.jpg",
+    story: "毛孔緊緻與修護：結合 綠番茄萃取、毛孔胜肽、單寧複合物 與菸鹼醯胺，清潔同時調理油脂分泌，幫助維持毛孔細緻與肌膚水潤不緊繃。洗臉後將臉部與雙手完全擦乾，取適量厚敷於鼻頭 靜待約 3～5 分鐘，等白色乳霜隨體溫逐漸轉變為透明油狀。用指腹以畫圈方式輕輕按摩 1～2 分鐘，幫助溶解浮出的皮脂顆粒",
+    specs: "容量50g+20g",
+    stars: 4.8,
+    reviewsCount: 94
+  },
+  {
+    id: "MK-26y12m30",
+    name: "屏障修復保濕霜冠軍面霜",
+    category: "保養",
+    price: 880,
+    unit: "組",
+    intro: "一抹融化！肉眼可見的「神經酰胺補水顆粒」輕輕推開瞬間化為高滲透保濕力，深層滋潤肌底～為脆弱肌、乾敏肌量身打造的低刺激配方，溫和修護受損屏障！",
+    vendor: "Aestura",
+    image: "/images/屏障修復保濕霜冠軍面霜.jpg",
+    story: "全臉＋全身均可使用一瓶搞定乾燥、泛紅、敏感困擾像為肌膚穿上隱形防護衣，鎖水修護一步到位！韓國醫美院線指定推薦敏感肌也能安心用的高效保養 強化皮膚屏障 長效保濕100小時 溫和零負擔擊退乾敏泛紅，就靠這一罐！",
+    specs: "80ml面霜+10ml潤唇膏",
+    stars: 4.8,
+    reviewsCount: 94
+  },
+  {
+    id: "MK-26y12m31",
+    name: "龜裂修復足跟貼",
+    category: "保養",
+    price: 190,
+    unit: "盒",
+    intro: "含有高分子透明質酸及乳木果油、BHA等成分，有效去角質、保濕並滋潤肌膚。集中保濕乾燥腳跟。每天只要一小時為腳跟注入營養，一次性使用獨立包裝，方便衛生",
+    vendor: "RIRE",
+    image: "/images/龜裂修復足跟貼.jpg",
+    story: "RIRE腳跟煥膚足貼含有凡士林、高分子透明質酸、泛醇、乳木果4大保濕成份。形成高濃縮保濕足貼滋潤乾裂腳後跟 尿素同BHA可以軟化同去除角質，有茶樹同尿囊素天然成份有效鎮靜肌膚",
+    specs: "10片/盒   洗澡後，將皮膚擦乾後1-2小時後撕下即可。",
+    stars: 4.8,
+    reviewsCount: 94
+  },
+  {
+    id: "MK-26y12m32",
+    name: "瘦身益生菌加強版",
+    category: "保健",
+    price: 630,
+    unit: "盒",
+    intro: "腸道保養與體態管理結合，是許多經常外食或想控制飲食族群必備益生菌。",
+    vendor: "鐘根堂 Lactofit",
+    image: "/images/瘦身益生菌加強版.jpg",
+    story: "* 益生菌（30億 CFU）。 結合多種活性乳酸菌與益生元，幫助改變細菌叢生態、增加腸道好菌並維持排便順暢。* 藤黃果萃取物（HCA 含量 900 mg）。 瓶身正面特別標註此成分，主要功能為協助抑制碳水化合物轉化為脂肪，輔助體脂肪管理。* 鋅（2.55 mg）。 有助於維持能量、醣類、蛋白質與核酸的正常代謝，並維持正常的免疫與細胞分裂機能。",
+    specs: "60支/罐。",
+    stars: 4.8,
+    reviewsCount: 94
+  },
+  {
+    id: "MK-26y12m33",
+    name: "晚安深度睡眠益生菌",
+    category: "保健",
+    price: 350,
+    unit: "盒",
+    intro: "這是一款兼顧腸道養護+安神助眠二合一，改善壓力型失眠。將「深層助眠 ✕ 腸道調理 ✕ 夜間代謝」三合一，真正做到「一邊睡覺，一邊調理身體」！",
+    vendor: "Bagio",
+    image: "/images/晚安深度睡眠益生菌.jpg",
+    story: "L-茶氨酸 10mg 舒緩神經緊張、平復焦慮情緒，減少入睡胡思亂想，溫和助眠，無褪黑素，不會產生依賴、次日不昏沈。19種復合益生菌，每條20億活菌 調節腸道菌群平衡，改善熬夜、壓力大引發的腸道紊亂、腹脹便秘；腸道健康間接提升睡眠質量。無褪黑素配方 適合長期熬夜、壓力失眠、淺眠易醒人群，學生、上班族、敏感體質都能長期吃。* 獨立條狀，隨身便攜，睡前溫水衝泡/直接吃都可* HACCP食品安全認證，韓國睡眠益生菌類熱銷款",
+    specs: "容量30條。",
+    stars: 4.8,
+    reviewsCount: 94
+  },
+  {
+    id: "MK-26y12m34",
+    name: "多合一沐浴鹽紅石榴香氛",
+    category: "盥洗",
+    price: 320,
+    unit: "罐",
+    intro: "配方中含有高達約 70% 的天然岩鹽結晶。岩鹽富含多種礦物質，並具有天然的潔淨特性，能在不傷害皮膚保護膜的前提下，深層清潔毛孔油脂與老廢角質",
+    vendor: "SHARCART",
+    image: "/images/多合一沐浴鹽紅石榴香氛.jpg",
+    story: "獨特雪酪（Sherbet）質地：不同於傳統顆粒粗糙的磨砂膏，它的質地綿密濕潤，遇水按摩時鹽粒會逐漸融化並產生細緻泡沫，減少對肌膚的摩擦刺激。• 紅石榴萃取與弱酸性配方：添加紅石榴精華提供保濕、滋養與抗氧化效果，洗後肌膚水潤滑嫩、不乾澀。",
+    specs: "200g",
+    stars: 4.8,
+    reviewsCount: 94
+  },
+  {
+    id: "MK-26y12m35",
+    name: "低分子膠原蛋白粉",
+    category: "保健",
+    price: 520,
+    unit: "罐",
+    intro: "高含量低分子魚膠原蛋白。 含有 75% 低分子魚膠原蛋白",
+    vendor: "BB LAB",
+    image: "/images/低分子膠原蛋白粉.jpg",
+    story: "• 1,000 Da微分子。 透過酵素水解技術將膠原蛋白分解為極小分子，能減少胃酸破壞並提升腸道吸收率。• 維生素 C 加乘。 每包添加 30 mg 維生素 C，能促進體內膠原蛋白的合成，並具備抗氧化作用。• 複方美肌成分。 升級系列還添加了彈性蛋白與玻尿酸支撐肌膚彈力並幫助鎖水。",
+    specs: "每包（2g）提供 1,500 mg",
+    stars: 4.8,
+    reviewsCount: 94
+  },
+  {
+    id: "MK-26y12m36",
+    name: "薰衣草臉&身體溫和去角質凝膠",
+    category: "保養",
+    price: 200,
+    unit: "罐",
+    intro: " 溫和凝膠質地。採用不含粗糙磨砂顆粒的水感凝膠配方，透過輕柔按摩吸附老廢角質與多餘油脂，減少對肌膚的物理性摩擦。",
+    vendor: "SHARCART",
+    image: "/images/薰衣草臉&身體溫和去角質凝膠.jpg",
+    story: "• 臉部與全身多效合一。 適用於所有膚質，除了臉部之外，也適合用於手肘、膝蓋、腳跟等容易堆積角質的身體部位。• 薰衣草舒緩與保濕。 添加薰衣草萃取精華，在去角質的同時提供舒緩與保濕效果",
+    specs: "100ml",
+    stars: 4.8,
+    reviewsCount: 94
+  },
+  {
+    id: "MK-26y12m37",
+    name: "護肝奶薊草錠",
+    category: "保健",
+    price: 999,
+    unit: "盒",
+    intro: " 水飛薊素是韓國食藥處核可有助於「維持肝臟健康」的機能性原料，常作為日常作息不規律、經常熬夜、應酬飲酒或外食族的日常營養補給。",
+    vendor: "日東製藥MY.ni",
+    image: "/images/護肝奶薊草錠.jpg",
+    story: "奶薊草萃取物每錠含有標準化活性成分 水飛薊素130 mg。",
+    specs: "容量30顆 一般成人建議 每日 1 次，每次 1 錠",
+    stars: 4.8,
+    reviewsCount: 94
+  },
+  {
+    id: "MK-26y12m38",
+    name: "特級初榨橄欖油膠囊檸檬飲",
+    category: "保健",
+    price: 90,
+    unit: "支",
+    intro: "促進排便順暢。優質油脂能潤滑腸道，幫助維持消化道機能，許多使用者反映飲用後排便較為順暢。",
+    vendor: "LATIB",
+    image: "/images/特級初榨橄欖油膠囊檸檬飲.jpg",
+    story: "抗氧化與提亮氣色。高濃度橄欖多酚搭配檸檬中的維生素 C 與維生素 E，有助於日常抗氧化、促進新陳代謝，並由內而外提亮膚況。",
+    specs: "",
+    stars: 4.8,
+    reviewsCount: 94
+  },
+  {
+    id: "MK-26y12m39",
+    name: "柔順修護免沖洗髮油",
+    category: "保養",
+    price: 530,
+    unit: "罐",
+    intro: "• 驚人的輕盈柔順感！完美柔順的觸感從指尖傳來• 為極度受損髮絲提供高營養蛋白精油護理，高效養護",
+    vendor: "UNOVE",
+    image: "/images/柔順修護免沖洗髮油.jpg",
+    story: "Tender Bloom 柔綻花香：這是該系列最受歡迎的經典香氣，前調帶有清新的柑橘與蜜桃果香，中後調轉為茉莉、玫瑰與溫潤的麝香，呈現自然、不刺鼻的韓系偽體香",
+    specs: "容量: 70ml",
+    stars: 4.8,
+    reviewsCount: 94
+  },
+  {
+    id: "MK-26y12m40-1",
+    name: "海鹽去角質沐浴露黃",
+    category: "盥洗",
+    price: 390,
+    unit: "罐",
+    intro: "含天然海鹽與杏桃果核微粒，能在每天洗澡時同步溫和微去除老廢角質。添加椰子來源起泡成分、蜂膠與多種植物萃取，洗後保濕不緊繃。",
+    vendor: "EVAS& Bathpa",
+    image: "/images/海鹽去角質沐浴露黃.jpg",
+    story: "溫和乾淨的棉質皂香，宛如剛曬過太陽的棉被，給人溫暖無害的清新體香感。• 前調：醛香、柑橘• 中調：牡丹、紫羅蘭、水仙• 後調：木質、琥珀、麝香",
+    specs: "容量1000ml",
+    stars: 4.8,
+    reviewsCount: 94
+  },
+  {
+    id: "MK-26y12m40-2",
+    name: "海鹽去角質沐浴露粉",
+    category: "盥洗",
+    price: 390,
+    unit: "罐",
+    intro: "含天然海鹽與杏桃果核微粒，能在每天洗澡時同步溫和微去除老廢角質。添加椰子來源起泡成分、蜂膠與多種植物萃取，洗後保濕不緊繃。",
+    vendor: "EVAS& Bathpa",
+    image: "/images/海鹽去角質沐浴露粉.jpg",
+    story: "甜美浪漫的清新花果香，洗後肌膚散發自然柔和的玫瑰氣息。舒緩日常緊繃感！• 前調：荔枝、木蘭、牡丹• 中調：玫瑰、山谷百合、黑醋栗• 後調：白麝香、琥珀",
+    specs: "容量1000ml",
+    stars: 4.8,
+    reviewsCount: 94
+  },
+  {
+   id: "MK-L57-1",
+   name: "晚安唇膜桃粉",
+   category: "保養",
+   price: 90,
+   unit: "/個",
+   intro: "玄彬、宋慧喬代言，美妝部落客強力推薦！睡前敷一層，打造水潤Q彈嬰兒唇",
+   vendor: "LANEIGE 蘭芝",
+   image: "/images/晚安唇膜.jpg",
+   story: "玄彬、宋慧喬雙重代言，全網美妝部落客一致強力推薦的護唇之星！利用夜間黃金睡眠時間，開啟雙唇的頂級水潤 SPA！「LANEIGE 蘭芝 晚安唇膜(莓果)」專為脆弱乾燥、容易脫皮的唇部肌膚設計。蘊含高濃度「莓果複合精華」與獨家「包膜鎖水科技 Moisture Wrap」，能在睡夢中深層灌注養分、瓦解頑固死皮角質。只需睡前敷上一層，翌日醒來輕輕一擦，即能重現令人稱羨的水嫩、飽滿、無死角的Q彈櫻桃美唇。【核心三大水潤力量】 莓果複合精華 (Berry Mix Complex)：富含草莓、覆盆莓、藍莓、蔓越莓等綜合莓果精華與活性維他命C，提供極致抗氧化修護，淡化因乾燥或色素沉澱引起的暗沉唇色，重現粉嫩好氣色。 獨家包膜鎖水科技 (Moisture Wrap)：首創富含玻尿酸與礦物質的鎖水網膜，在嘴唇表面形成透氣保護網，鎖定滋養成分不流失，長效鎖水保濕整整 8 小時。 夜間溫和代謝死皮：利用睡眠時間充分軟化、代謝唇部乾燥脫皮。次日起床用化妝棉或紙巾輕輕擦拭，即可帶走老廢角質，使嘴唇一整天柔嫩細滑、完美貼合各式唇彩。【使用感受】凍狀柔滑質地，上唇即化、甜美芬芳。帶有淡淡微甜的綜合莓果香氣，伴您舒緩入眠，且清爽不黏嘴、不悶厚、超強吸收力，是您每日睡前必備的儀式感小保養。",
+   specs: "規格：個 / 3g / 材質：凍狀 / 主要成分：莓果複合精華(草莓、藍莓、覆盆莓、蔓越莓)、維他命C、玻尿酸、礦物質鎖水因子 / 適用用途：夜間密集滋潤修護、瓦解老廢角質死皮、淡化唇紋、改善雙唇乾燥乾裂 / 使用方法：上床睡覺前，取足量晚安唇膜均勻塗抹於雙唇上。次日早晨，用紙巾或化妝棉輕輕擦拭肌膚，即可溫和帶走溶解的死皮角質，展現柔嫩細緻的水潤雙唇。",
+   stars: 4.9,
+   reviewsCount: 165
+ },
+ {
+   id: "MK-L57-2",
+   name: "晚安唇膜紫",
+   category: "保養",
+   price: 90,
+   unit: "/個",
+   intro: "玄彬、宋慧喬代言，美妝部落客強力推薦！睡前敷一層，打造水潤Q彈嬰兒唇",
+   vendor: "LANEIGE 蘭芝",
+   image: "/images/睡美人晚安唇膜.jpg",
+   story: "玄彬、宋慧喬雙重代言，全網美妝部落客一致強力推薦的護唇之星！利用夜間黃金睡眠時間，開啟雙唇的頂級水潤 SPA！「LANEIGE 蘭芝 晚安唇膜(莓果)」專為脆弱乾燥、容易脫皮的唇部肌膚設計。蘊含高濃度「莓果複合精華」與獨家「包膜鎖水科技 Moisture Wrap」，能在睡夢中深層灌注養分、瓦解頑固死皮角質。只需睡前敷上一層，翌日醒來輕輕一擦，即能重現令人稱羨的水嫩、飽滿、無死角的Q彈櫻桃美唇。【核心三大水潤力量】 莓果複合精華 (Berry Mix Complex)：富含草莓、覆盆莓、藍莓、蔓越莓等綜合莓果精華與活性維他命C，提供極致抗氧化修護，淡化因乾燥或色素沉澱引起的暗沉唇色，重現粉嫩好氣色。 獨家包膜鎖水科技 (Moisture Wrap)：首創富含玻尿酸與礦物質的鎖水網膜，在嘴唇表面形成透氣保護網，鎖定滋養成分不流失，長效鎖水保濕整整 8 小時。 夜間溫和代謝死皮：利用睡眠時間充分軟化、代謝唇部乾燥脫皮。次日起床用化妝棉或紙巾輕輕擦拭，即可帶走老廢角質，使嘴唇一整天柔嫩細滑、完美貼合各式唇彩。【使用感受】凍狀柔滑質地，上唇即化、甜美芬芳。帶有淡淡微甜的綜合莓果香氣，伴您舒緩入眠，且清爽不黏嘴、不悶厚、超強吸收力，是您每日睡前必備的儀式感小保養。",
+   specs: "規格：個 / 3g / 材質：凍狀 / 主要成分：莓果複合精華(草莓、藍莓、覆盆莓、蔓越莓)、維他命C、玻尿酸、礦物質鎖水因子 / 適用用途：夜間密集滋潤修護、瓦解老廢角質死皮、淡化唇紋、改善雙唇乾燥乾裂 / 使用方法：上床睡覺前，取足量晚安唇膜均勻塗抹於雙唇上。次日早晨，用紙巾或化妝棉輕輕擦拭肌膚，即可溫和帶走溶解的死皮角質，展現柔嫩細緻的水潤雙唇。",
+   stars: 4.9,
+   reviewsCount: 165
+ },{
+   id: "MK-L57-3",
+   name: "晚安唇膜黃",
+   category: "保養",
+   price: 90,
+   unit: "/個",
+   intro: "玄彬、宋慧喬代言，美妝部落客強力推薦！睡前敷一層，打造水潤Q彈嬰兒唇",
+   vendor: "LANEIGE 蘭芝",
+   image: "/images/睡美人晚安唇膜.jpg",
+   story: "玄彬、宋慧喬雙重代言，全網美妝部落客一致強力推薦的護唇之星！利用夜間黃金睡眠時間，開啟雙唇的頂級水潤 SPA！「LANEIGE 蘭芝 晚安唇膜(莓果)」專為脆弱乾燥、容易脫皮的唇部肌膚設計。蘊含高濃度「莓果複合精華」與獨家「包膜鎖水科技 Moisture Wrap」，能在睡夢中深層灌注養分、瓦解頑固死皮角質。只需睡前敷上一層，翌日醒來輕輕一擦，即能重現令人稱羨的水嫩、飽滿、無死角的Q彈櫻桃美唇。【核心三大水潤力量】 莓果複合精華 (Berry Mix Complex)：富含草莓、覆盆莓、藍莓、蔓越莓等綜合莓果精華與活性維他命C，提供極致抗氧化修護，淡化因乾燥或色素沉澱引起的暗沉唇色，重現粉嫩好氣色。 獨家包膜鎖水科技 (Moisture Wrap)：首創富含玻尿酸與礦物質的鎖水網膜，在嘴唇表面形成透氣保護網，鎖定滋養成分不流失，長效鎖水保濕整整 8 小時。 夜間溫和代謝死皮：利用睡眠時間充分軟化、代謝唇部乾燥脫皮。次日起床用化妝棉或紙巾輕輕擦拭，即可帶走老廢角質，使嘴唇一整天柔嫩細滑、完美貼合各式唇彩。【使用感受】凍狀柔滑質地，上唇即化、甜美芬芳。帶有淡淡微甜的綜合莓果香氣，伴您舒緩入眠，且清爽不黏嘴、不悶厚、超強吸收力，是您每日睡前必備的儀式感小保養。",
+   specs: "規格：個 / 3g / 材質：凍狀 / 主要成分：莓果複合精華(草莓、藍莓、覆盆莓、蔓越莓)、維他命C、玻尿酸、礦物質鎖水因子 / 適用用途：夜間密集滋潤修護、瓦解老廢角質死皮、淡化唇紋、改善雙唇乾燥乾裂 / 使用方法：上床睡覺前，取足量晚安唇膜均勻塗抹於雙唇上。次日早晨，用紙巾或化妝棉輕輕擦拭肌膚，即可溫和帶走溶解的死皮角質，展現柔嫩細緻的水潤雙唇。",
+   stars: 4.9,
+   reviewsCount: 165
+ },{
+   id: "MK-L57-4",
+   name: "晚安唇膜粉",
+   category: "保養",
+   price: 90,
+   unit: "/個",
+   intro: "玄彬、宋慧喬代言，美妝部落客強力推薦！睡前敷一層，打造水潤Q彈嬰兒唇",
+   vendor: "LANEIGE 蘭芝",
+   image: "/images/睡美人晚安唇膜.jpg",
+   story: "玄彬、宋慧喬雙重代言，全網美妝部落客一致強力推薦的護唇之星！利用夜間黃金睡眠時間，開啟雙唇的頂級水潤 SPA！「LANEIGE 蘭芝 晚安唇膜(莓果)」專為脆弱乾燥、容易脫皮的唇部肌膚設計。蘊含高濃度「莓果複合精華」與獨家「包膜鎖水科技 Moisture Wrap」，能在睡夢中深層灌注養分、瓦解頑固死皮角質。只需睡前敷上一層，翌日醒來輕輕一擦，即能重現令人稱羨的水嫩、飽滿、無死角的Q彈櫻桃美唇。【核心三大水潤力量】 莓果複合精華 (Berry Mix Complex)：富含草莓、覆盆莓、藍莓、蔓越莓等綜合莓果精華與活性維他命C，提供極致抗氧化修護，淡化因乾燥或色素沉澱引起的暗沉唇色，重現粉嫩好氣色。 獨家包膜鎖水科技 (Moisture Wrap)：首創富含玻尿酸與礦物質的鎖水網膜，在嘴唇表面形成透氣保護網，鎖定滋養成分不流失，長效鎖水保濕整整 8 小時。 夜間溫和代謝死皮：利用睡眠時間充分軟化、代謝唇部乾燥脫皮。次日起床用化妝棉或紙巾輕輕擦拭，即可帶走老廢角質，使嘴唇一整天柔嫩細滑、完美貼合各式唇彩。【使用感受】凍狀柔滑質地，上唇即化、甜美芬芳。帶有淡淡微甜的綜合莓果香氣，伴您舒緩入眠，且清爽不黏嘴、不悶厚、超強吸收力，是您每日睡前必備的儀式感小保養。",
+   specs: "規格：個 / 3g / 材質：凍狀 / 主要成分：莓果複合精華(草莓、藍莓、覆盆莓、蔓越莓)、維他命C、玻尿酸、礦物質鎖水因子 / 適用用途：夜間密集滋潤修護、瓦解老廢角質死皮、淡化唇紋、改善雙唇乾燥乾裂 / 使用方法：上床睡覺前，取足量晚安唇膜均勻塗抹於雙唇上。次日早晨，用紙巾或化妝棉輕輕擦拭肌膚，即可溫和帶走溶解的死皮角質，展現柔嫩細緻的水潤雙唇。",
+   stars: 4.9,
+   reviewsCount: 165
+ },
+
 ];
 
 export default function App() {
@@ -1563,15 +2094,45 @@ export default function App() {
                            product.name.includes("綜合水果") ? "綜合水果" : ""}
                         </span>
                       )}
+                      {product.name.includes("超持久光感裸膚氣墊粉餅") && (
+                        <span className={`text-[10px] md:text-xs px-2.5 py-1 rounded-full font-semibold border tracking-wider shadow-sm shrink-0 ${
+                          product.name.includes("#21") ? "bg-pink-50 text-pink-500 border-pink-200" :
+                          product.name.includes("#23") ? "bg-red-50 text-red-600 border-red-200" :
+                          "bg-amber-50 text-amber-600 border-amber-200"
+                        }`}>
+                          {product.name.includes("#21") ? "亮白裸膚" :
+                           product.name.includes("#23") ? "自然裸膚" : ""}
+                        </span>
+                      )}
+                      {product.name.includes("無痕自然遮瑕粉底棒SPF50+PA++++") && (
+                        <span className={`text-[10px] md:text-xs px-2.5 py-1 rounded-full font-semibold border tracking-wider shadow-sm shrink-0 ${
+                          product.name.includes("#01") ? "bg-amber-50 text-amber-700 border-amber-200" :
+                          product.name.includes("#03") ? "bg-stone-100 text-stone-700 border-stone-300" :
+                          "bg-amber-50 text-amber-600 border-amber-200"
+                        }`}>
+                          {product.name.includes("#01") ? "象牙" :
+                           product.name.includes("#03") ? "柔沙" : ""}
+                        </span>
+                      )}
+                      {product.name.includes("海鹽去角質沐浴露") && (
+                        <span className={`text-[10px] md:text-xs px-2.5 py-1 rounded-full font-semibold border tracking-wider shadow-sm shrink-0 ${
+                          product.name.includes("黃") ? "bg-yellow-50 text-yellow-700 border-yellow-200" :
+                          product.name.includes("粉") ? "bg-pink-50 text-pink-600 border-pink-200" :
+                          "bg-amber-50 text-amber-600 border-amber-200"
+                        }`}>
+                          {product.name.includes("黃") ? "純淨皂香" :
+                           product.name.includes("粉") ? "柔和玫瑰" : ""}
+                        </span>    
+                      )}
                       {product.name.includes("秀膚生 Cell Fusion C") && (
                         <span className={`text-[10px] md:text-xs px-2.5 py-1 rounded-full font-semibold border tracking-wider shadow-sm shrink-0 ${
                           product.name.includes("舒緩冰感保濕面膜") ? "bg-blue-50 text-blue-600 border-blue-200" :
-                          product.name.includes("積雪草涼感舒緩面膜") ? "bg-emerald-50 text-emerald-600 border-emerald-200" :
+                          product.name.includes("積雪草涼感舒緩面膜") ? "bg-blue-50 text-blue-600 border-blue-200" :
                           "bg-amber-50 text-amber-600 border-amber-200"
                         }`}>
                           {product.name.includes("舒緩冰感保濕面膜") ? "舒緩冰感" :
                            product.name.includes("積雪草涼感舒緩面膜") ? "積雪草涼感" : ""}
-                        </span>
+                        </span>  
                       )}
                       {product.name.includes("飯店療癒保濕香氛沐浴露") && (
                         <span className={`text-[10px] md:text-xs px-2.5 py-1 rounded-full font-semibold border tracking-wider shadow-sm shrink-0 ${
@@ -1722,6 +2283,20 @@ export default function App() {
                            product.name.includes("#07五星級木香/飯店") ? "#07五星級木香/飯店" :
                            product.name.includes("#13扁柏/檜木") ? "#13扁柏/檜木" :""}
                         </span>  
+                      )}
+                      {product.name.includes("晚安唇膜") && (
+                        <span className={`text-[10px] md:text-xs px-2.5 py-1 rounded-full font-semibold border tracking-wider shadow-sm shrink-0 ${
+                          product.name.includes("桃粉") ? "bg-fuchsia-50 text-fuchsia-600 border-fuchsia-200" :
+                          product.name.includes("紫") ? "bg-purple-50 text-purple-600 border-purple-200" :
+                          product.name.includes("黃") ? "bg-yellow-50 text-yellow-700 border-yellow-200" :
+                          product.name.includes("粉") ? "bg-pink-50 text-pink-500 border-pink-200" :
+                          "bg-amber-50 text-amber-600 border-amber-200"
+                        }`}>
+                          {product.name.includes("桃粉") ? "莓果" :
+                           product.name.includes("紫") ? "小熊軟糖" :
+                           product.name.includes("黃") ? "芒果" :
+                           product.name.includes("粉") ? "甜蜜糖果" :""}
+                        </span>    
                       )}
                       {product.name.includes("最新款完美無瑕粉底液") && (
                         <span className={`text-[10px] md:text-xs px-2.5 py-1 rounded-full font-semibold border tracking-wider shadow-sm shrink-0 ${
@@ -1956,6 +2531,36 @@ export default function App() {
                            selectedProduct.name.includes("積雪草涼感舒緩面膜") ? "綠色～積雪草" : ""}
                         </span>
                     )}
+                      {selectedProduct.name.includes("超持久光感裸膚氣墊粉餅") && (
+                        <span className={`text-xs px-3 py-1.5 rounded-full font-bold border tracking-wider shadow-sm ${
+                          selectedProduct.name.includes("#21") ? "bg-red-50 text-red-600 border-red-200" :
+                          selectedProduct.name.includes("#23") ? "bg-pink-50 text-pink-500 border-pink-200" :
+                          "bg-amber-50 text-amber-600 border-amber-200"
+                        }`}>
+                          {selectedProduct.name.includes("#21") ? "亮白裸膚" :
+                           selectedProduct.name.includes("#23") ? "自然裸膚" : ""}
+                        </span> 
+                    )}
+                      {selectedProduct.name.includes("海鹽去角質沐浴露") && (
+                        <span className={`text-xs px-3 py-1.5 rounded-full font-bold border tracking-wider shadow-sm ${
+                          selectedProduct.name.includes("黃") ? "bg-yellow-50 text-yellow-700 border-yellow-200" :
+                          selectedProduct.name.includes("粉") ? "bg-pink-50 text-pink-600 border-pink-200" :
+                          "bg-amber-50 text-amber-600 border-amber-200"
+                        }`}>
+                          {selectedProduct.name.includes("黃") ? "純淨皂香" :
+                           selectedProduct.name.includes("粉") ? "柔和玫瑰" : ""}
+                        </span>      
+                    )}
+                      {selectedProduct.name.includes("無痕自然遮瑕粉底棒SPF50+PA++++") && (
+                        <span className={`text-xs px-3 py-1.5 rounded-full font-bold border tracking-wider shadow-sm ${
+                          selectedProduct.name.includes("#01") ? "bg-amber-50 text-amber-700 border-amber-200" :
+                          selectedProduct.name.includes("#03") ? "bg-stone-100 text-stone-700 border-stone-300" :
+                          "bg-amber-50 text-amber-600 border-amber-200"
+                        }`}>
+                          {selectedProduct.name.includes("#01") ? "象牙" :
+                           selectedProduct.name.includes("#03") ? "柔沙" : ""}
+                        </span>       
+                    )}
                       {selectedProduct.name.includes("鑽石潤唇膏") && (
                         <span className={`text-xs px-3 py-1.5 rounded-full font-bold border tracking-wider shadow-sm ${
                           selectedProduct.name.includes("粉色款") ? "bg-pink-50 text-pink-500 border-pink-200" :
@@ -2156,7 +2761,20 @@ export default function App() {
                          selectedProduct.name.includes("黃色") ? "維他命菸鹼醯胺" :
                          selectedProduct.name.includes("藍色") ? "多重保濕鎮靜" :
                          selectedProduct.name.includes("粉色") ? "膠原蛋白" :""}
-                      </span>        
+                      </span>  
+                    {selectedProduct.name.includes("晚安唇膜") && (
+                      <span className={`text-xs px-3 py-1.5 rounded-full font-bold border tracking-wider shadow-sm ${
+                        selectedProduct.name.includes("桃粉") ? "bg-fuchsia-50 text-fuchsia-600 border-fuchsia-200" :
+                        selectedProduct.name.includes("紫") ? "bg-purple-50 text-purple-600 border-purple-200" :
+                        selectedProduct.name.includes("黃") ? "bg-yellow-50 text-yellow-700 border-yellow-200" :
+                        selectedProduct.name.includes("粉") ? "bg-pink-50 text-pink-500 border-pink-200" :
+                        "bg-stone-50 text-stone-600 border-stone-200"
+                      }`}>
+                        {selectedProduct.name.includes("桃粉") ? "莓果" :
+                         selectedProduct.name.includes("紫") ? "小熊軟糖" :
+                         selectedProduct.name.includes("黃") ? "芒果" :
+                         selectedProduct.name.includes("粉") ? "甜蜜糖果" :""}
+                      </span>           
                     )}
                     {selectedProduct.name.includes("蓮蓬頭過濾器") && (
                       <span className={`text-xs px-3 py-1.5 rounded-full font-bold border tracking-wider shadow-sm ${
