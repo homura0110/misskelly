@@ -2761,7 +2761,8 @@ export default function App() {
                          selectedProduct.name.includes("黃色") ? "維他命菸鹼醯胺" :
                          selectedProduct.name.includes("藍色") ? "多重保濕鎮靜" :
                          selectedProduct.name.includes("粉色") ? "膠原蛋白" :""}
-                      </span>  
+                      </span>
+                    )}    
                     {selectedProduct.name.includes("晚安唇膜") && (
                       <span className={`text-xs px-3 py-1.5 rounded-full font-bold border tracking-wider shadow-sm ${
                         selectedProduct.name.includes("桃粉") ? "bg-fuchsia-50 text-fuchsia-600 border-fuchsia-200" :
